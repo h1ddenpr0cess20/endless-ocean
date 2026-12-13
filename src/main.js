@@ -127,8 +127,8 @@ ball.y = ocean.sea.sample(0, 0).height;
 
 const buoys = createBuoys(GFX, scene);
 const effects = createEffects(GFX, scene, { ground: ocean.sea });
-const drop = new GFX.SphereGeometry(0.09, 6, 4);
-const dropMaterial = new GFX.MeshBasicMaterial({ name: 'spray', color: new GFX.Color('#e8f4f6'), transparent: true, opacity: 0.85 });
+const drop = new GFX.SphereGeometry(0.045, 10, 8);
+const dropMaterial = new GFX.MeshBasicMaterial({ name: 'spray', color: new GFX.Color('#e8f4f6'), transparent: true, opacity: 0.52, depthWrite: false });
 const sound = createSound();
 
 const input = createInput(host, {
